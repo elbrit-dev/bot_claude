@@ -1,0 +1,28 @@
+Invoice,Posting Date,Customer,Due Date,Status,Grand Total,Outstanding Amount
+INV-TL26-00002,2026-05-07,Divya Pharma Distributors Pvt Ltd,2026-05-14,Unpaid,34849.79,34850
+INV-MW26-00079,2026-05-07,Saviour Wellness Private Limited,2026-06-06,Unpaid,23757.09,23757
+INV-MW26-00080,2026-05-07,Saviour Wellness Private Limited,2026-06-06,Credit Note Issued,18865.88,0
+INV-DL26-00243,2026-05-09,Elbrit Lifesciences Private Limited,2026-05-30,Unpaid,16699.20,16699
+INV-MW26-00082,2026-05-09,Saviour Wellness Private Limited,2026-06-08,Unpaid,14219.98,14220
+INV-DL26-00242,2026-05-07,Shanvi Pharma,2026-06-21,Unpaid,14164.40,14164
+INV-KL26-00149,2026-05-09,Elbrit Lifesciences Private Limited,2026-05-30,Internal Transfer,4807.60,0
+INV-MW26-00081,2026-05-09,Elbrit Lifesciences Private Limited,2026-05-30,Internal Transfer,1697.35,0
+INV-KL26-00148,2026-05-07,Indian Institute Of Diabetes,2026-06-06,Unpaid,1369.72,1370
+CI-CH26-00089,2026-05-08,Kannan Agencies,2026-05-29,Paid,0.00,0
+INV-26-00002,2026-05-12,Maruthi Agencies,2026-05-19,Draft,-5430.30,0
+CN-26-00261,2026-05-12,Maruthi Agencies,2026-05-19,Return,-5430.30,0
+CN-CH26-00002,2026-05-06,Aaditya Pharmex,2026-05-27,Draft,-121.49,-121
+CN-26-00260,2026-05-05,Aaditya Pharmex,2026-05-26,Draft,-883.68,-884
+CN-CH26-00001,2026-05-04,Aaditya Pharmex,2026-05-25,Return,-4418.40,-4418
+INV-26-00001,2026-05-12,Saviour Wellness Private Limited,2026-06-11,Return,-18865.88,0
+INV-TL26-00001,2026-05-02,Venkatasai Agencies Drugs Pvt Ltd,2026-05-23,Cancelled,96147.60,96148
+INV-DL26-00241,2026-05-02,Bindal Medicals,2026-06-16,Cancelled,40701.15,40701
+INV-DL26-00238,2026-05-02,Arjun Pharma,2026-06-16,Cancelled,30159.68,30160
+INV-CB26-00418,2026-05-02,Success Pharmaa & Vaccine,2026-05-23,Cancelled,26292.00,26292
+INV-CHE26-00007,2026-05-02,Aaditya Pharmex,2026-05-23,Cancelled,17961.62,17962
+INV-KL26-00147,2026-05-02,D L S Agency,2026-06-01,Cancelled,17212.34,17212
+INV-DL26-00240,2026-05-02,Smartcity Distributors Llp,2026-06-16,Cancelled,16168.42,16168
+INV-CBE26-00001,2026-05-02,Shalimar Agencies,2026-05-23,Cancelled,10287.38,10287
+INV-DL26-00239,2026-05-02,Giriraj Pharma,2026-06-16,Cancelled,10122.84,10123
+INV-CH26-00278,2026-05-02,N.S.PHARMACEUTICAL Distributors,2026-05-23,Cancelled,1686.74,1687
+INV-CH26-00277,2026-05-02,Jlcity Pharma India Pvt Ltd,2026-05-23,Cancelled,1214.96,1215

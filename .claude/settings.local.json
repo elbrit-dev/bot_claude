@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python setup_erpnext.py)",
+      "PowerShell(& \"C:/Users/muthu/AppData/Local/Programs/Python/Python313/python.exe\" -m pip install python-dotenv composio)",
+      "PowerShell(& \"C:/Users/muthu/AppData/Local/Programs/Python/Python313/python.exe\" \"c:/Users/muthu/OneDrive - Elbrit Life Sciences Pvt Ltd/Desktop/bot/setup_erpnext.py\")",
+      "PowerShell(Resolve-DnsName backend.composio.dev -ErrorAction SilentlyContinue)",
+      "PowerShell(Test-NetConnection backend.composio.dev -Port 443 -WarningAction SilentlyContinue)",
+      "PowerShell(& \"C:/Users/muthu/AppData/Local/Programs/Python/Python313/python.exe\" -m pip install fastmcp)",
+      "PowerShell(& \"C:/Users/muthu/AppData/Local/Programs/Python/Python313/python.exe\" \"c:/Users/muthu/OneDrive - Elbrit Life Sciences Pvt Ltd/Desktop/bot/client_erpnext.py\")"
+    ]
+  }
+}
